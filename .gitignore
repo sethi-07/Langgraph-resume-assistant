@@ -1,0 +1,6 @@
+.env
+venv/
+.venv/
+__pycache__/
+draft_resume.txt
+resume_draft.txt
